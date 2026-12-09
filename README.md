@@ -16,12 +16,11 @@ To Simulate Triangular-wave-generator using Op-amp
  
 
   **CIRCUIT DIAGRAM**
-<img width="899" height="1599" alt="image" src="https://github.com/user-attachments/assets/585efd06-de3b-4967-867a-176213583d9a" /> 
 
+<img width="785" height="455" alt="image" src="https://github.com/user-attachments/assets/fd02e02b-41dd-4e0a-894e-14cb8281aee5" />
 
   **Output waveform**
-<img width="1599" height="899" alt="image" src="https://github.com/user-attachments/assets/f9203c6b-f06c-4993-8dff-49564b7af67a" />
-
+<img width="1600" height="1000" alt="image" src="https://github.com/user-attachments/assets/edf9f67a-5764-49f1-bf4a-424351ee86d2" />
 
 
 **RESULT:**
